@@ -19,8 +19,7 @@
 <main>
   <h1>Bash 1.0.0 — Cosmos shell package</h1>
   <p>Bourne Again Shell for Cosmos: scripting and automation workhorse.</p>
-  <pre><code>atlas install bash
-os shell set bash</code></pre>
+  <pre><code>{shell}$</code></pre>
   <p>Prompt template shipped by this package:</p>
   <pre><code>{user}@{host}:{cwd}$</code></pre>
   <ul>
@@ -28,6 +27,14 @@ os shell set bash</code></pre>
     <li>job-control</li>
     <li>programmable-completion</li>
   </ul>
+  <p>Upstream default prompt: <code>\s-\v\$</code> (GNU Bash manual: PS1 default '\s-\v\
+  <p>This bundle is the Atlas package record. Switching shells happens in
+  tty1 via <code>os shell set bash</code>; the prompt above is read from
+  <code>shell.json</code> once the package is installed.</p>
+</main>
+</body>
+</html>
+).</p>
   <p>This bundle is the Atlas package record. Switching shells happens in
   tty1 via <code>os shell set bash</code>; the prompt above is read from
   <code>shell.json</code> once the package is installed.</p>

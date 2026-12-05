@@ -1,10 +1,12 @@
 {
   "shell": "bash",
-  "prompt": "{user}@{host}:{cwd}$",
+  "prompt": "{shell}$",
   "description": "Bourne Again Shell for Cosmos: scripting and automation workhorse.",
   "features": [
     "scripting",
     "job-control",
     "programmable-completion"
-  ]
+  ],
+  "upstream_prompt": "\\s-\\v\\$",
+  "upstream_source": "GNU Bash manual: PS1 default '\\s-\\v\\$'"
 }
