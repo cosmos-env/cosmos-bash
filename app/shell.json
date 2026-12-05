@@ -1,0 +1,10 @@
+{
+  "shell": "bash",
+  "prompt": "{user}@{host}:{cwd}$",
+  "description": "Bourne Again Shell for Cosmos: scripting and automation workhorse.",
+  "features": [
+    "scripting",
+    "job-control",
+    "programmable-completion"
+  ]
+}

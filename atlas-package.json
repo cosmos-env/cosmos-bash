@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "com.cosmos.shell.bash",
+  "name": "Bash",
+  "version": "1.0.0",
+  "kind": "shell",
+  "appDir": "app",
+  "summary": "Bourne Again Shell for Cosmos: scripting and automation workhorse.",
+  "description": "Bourne Again Shell for Cosmos: scripting and automation workhorse.",
+  "author": "Cosmos Project",
+  "license": "MIT",
+  "tags": [
+    "shell",
+    "cli",
+    "tui"
+  ],
+  "entry": "index.html",
+  "provides": [
+    "bash"
+  ]
+}
